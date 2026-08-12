@@ -4,169 +4,173 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
 
 <style>
-
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Poppins', sans-serif;
 }
 
 body{
-    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    font-family:'Oxanium',sans-serif;
+    background:url('https://i.ibb.co/7x4vqZqd/image.jpg') no-repeat center center;
+    background-size:cover;
+
     display:flex;
     justify-content:center;
     align-items:center;
     min-height:100vh;
 }
 
-/* CONTAINER */
-.container{
-    width:90%;
-    max-width:380px;
-    background:rgba(255,255,255,0.05);
-    backdrop-filter:blur(15px);
-    border-radius:20px;
-    padding:25px;
+/* Mobile Container */
+.glass-box{
+    width:100%;
+    max-width:390px;
+    min-height:100vh;
+
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(8px);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
     text-align:center;
-    color:white;
-    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    padding:25px 20px;
 }
 
-/* PROFILE IMAGE */
-.profile{
-    width:80px;
-    height:80px;
+.logo-img{
+    width:120px;
+    height:120px;
     border-radius:50%;
-    border:3px solid #38bdf8;
-    margin-bottom:15px;
+    border:3px solid #ffdb4d;
+    box-shadow:0 0 18px #ffdb4d;
     object-fit:cover;
+    margin-bottom:18px;
 }
 
-/* HEADING */
-h1{
-    font-size:22px;
+.title{
+    color:#ffdb4d;
+    font-size:30px;
     font-weight:700;
+    text-shadow:0 0 15px #ffdb4d;
     margin-bottom:8px;
 }
 
-.sub{
-    font-size:13px;
-    opacity:0.8;
-    margin-bottom:15px;
+.sub-title{
+    color:#ffe26f;
+    font-size:18px;
+    margin-bottom:25px;
 }
 
-/* BUTTON */
-a.btn{
-    display:block;
+.join-btn{
     width:100%;
-    padding:14px;
-    margin:12px 0;
-    border-radius:50px;
-    font-size:16px;
-    font-weight:600;
+    padding:16px;
     text-decoration:none;
-    background:linear-gradient(135deg,#38bdf8,#4ade80);
-    color:#000;
-    transition:0.3s;
+    color:#fff;
+    font-size:18px;
+    font-weight:700;
+
+    border-radius:12px;
+    background:linear-gradient(90deg,#0088cc,#00a8ff);
+
+    box-shadow:0 0 15px #00a8ff;
+
+    animation:pulse 1.8s infinite;
+    margin-bottom:20px;
 }
 
-a.btn:hover{
-    transform:scale(1.05);
-    box-shadow:0 0 15px #4ade80;
+.join-btn:hover{
+    transform:scale(1.03);
 }
 
-/* POINTS */
-.points{
-    text-align:left;
-    margin-top:10px;
-    font-size:14px;
-    line-height:1.8;
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(.95);}
+100%{transform:scale(1);}
 }
 
-.points span{
-    display:block;
+.highlight{
+    color:#ffdb4d;
+    border:1px solid #ffdb4d;
+    padding:8px 14px;
+    border-radius:8px;
+    margin:15px 0;
+    box-shadow:0 0 12px rgba(255,219,77,.4);
 }
 
-/* FOOTER */
-.footer{
-    margin-top:15px;
-    font-size:11px;
-    opacity:0.7;
-    line-height:1.5;
+p{
+    color:#fff;
+    font-size:16px;
+    margin:6px 0;
 }
 
-/* ADS */
-.ads{
-    margin-top:15px;
+footer{
+    margin-top:18px;
     font-size:12px;
-    padding:8px;
-    border-radius:10px;
+    color:#ccc;
+}
+
+.ads{
+    margin-top:20px;
     background:linear-gradient(135deg,#4f46e5,#9333ea,#ec4899);
-    box-shadow:0 0 10px rgba(236,72,153,0.5);
-    animation: glow 2s infinite alternate;
+    padding:10px 14px;
+    border-radius:10px;
+    color:#fff;
+    font-size:13px;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+    animation:glow 2s infinite alternate;
 }
 
 .ads a{
-    color:#6cb6ff;
+    color:#7cc5ff;
     text-decoration:none;
     font-weight:700;
 }
 
-/* ANIMATION */
-@keyframes glow {
-    from { box-shadow:0 0 8px #9333ea; }
-    to   { box-shadow:0 0 14px #ec4899; }
+@keyframes glow{
+from{box-shadow:0 0 8px #9333ea;}
+to{box-shadow:0 0 18px #ec4899;}
 }
-
 </style>
-
-<!-- Meta Safety -->
-<meta name="robots" content="noindex">
 
 </head>
 <body>
 
-<div class="container">
+<div class="glass-box">
 
-    <img src="https://i.ibb.co/27DW8HCH/Screenshot-20260624-205419-jpg.jpg" class="profile">
+<img src="https://i.ibb.co/mFct4PtW/l3et-M0at-Dy-Ph-Rto-Z7gkj-OZ78ksoecyo-SHh-Syxr-VZwaa-GEt-UE-ldm-Nv-C7u-RC-Ukl-PUy-BNg0f-MF0-NEXO9fw-A.jpg" class="logo-img">
 
-    <h1>DILPREET OFFICIAL</h1>
-    <div class="sub">Learn • Practice • Improve Your Trading Skills</div>
+<div class="title">TRADER GUPTA™</div>
 
-    <!-- BUTTON 1 -->
-    <a href="https://t.me/+lgSkcdk5rDZhNTU1" class="btn">
-        Join Free  Learning Community
-    </a>
+<div class="sub-title">📊 Stock Market Learning Community</div>
 
-    <div class="points">
-        <span>📊 Basics of NIFTY, BANKNIFTY & SENSEX</span>
-        <span>📘 Trading Education & Concepts</span>
-        <span>⚠️ Risk Management Awareness</span>
-        <span>📢 Market Insights for Learning</span>
-    </div>
+<a href="https://t.me/+HiQVKQWleFUwNGFl" class="join-btn" target="_blank">
+🚀 Join Our Telegram Group
+</a>
 
-    <!-- BUTTON 2 -->
-    <a href="https://t.me/+lgSkcdk5rDZhNTU1" class="btn">
-        Join Free  Learning Community
-    </a>
+<div class="highlight">
+🔥 India's Trusted Learning Group
+</div>
 
-    <div class="footer">
-        Disclaimer: This content is for educational purposes only. 
-        We do not provide investment advice or stock recommendations. 
-        We are not SEBI registered. Stock market investments are subject to market risks.
-    </div>
+<p>🎯 Live Educational Sessions</p>
+<p>📘 Learn Stocks • Indices • Concepts</p>
+<p>🚀 Join Free Community Today</p>
 
-    <div class="ads">
-        🔥 Powered by 
-        <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank">ADSBUILD AGENCY</a>
-    </div>
+<footer>
+Educational purpose only. No investment advice.
+</footer>
 
+<div class="ads">
+🔥 Ads by
+<a href="https://t.me/+k-z6FWZrh_RjYzBl" target="_blank">
+ADBUILD AGENCY
+</a>
+• Instant Growth 🚀
+</div>
 
 </div>
 <!-- Meta Pixel Code -->
@@ -179,11 +183,12 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1441365164678954');
+fbq('init', '2249320165815644');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1441365164678954&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=2249320165815644&ev=PageView&noscript=1"
 /></noscript>
-<!-- End Meta Pixel Code --></body>
+<!-- End Meta Pixel Code -->
+</body>
 </html>
